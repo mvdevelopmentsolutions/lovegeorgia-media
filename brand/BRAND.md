@@ -1,0 +1,34 @@
+# Love Georgia brand (@lovegeorgiausa)
+
+Direction: **Red Clay & Peach** (approved by Jason, Dec 16, 2026). Same family as Love Augusta: italic "Love", the name in bold caps, a spaced-out tagline, and the same reel layout.
+
+## Files in this folder
+- `*-profile-picture-2048.png` and `-1080.png`: profile picture for Facebook and Instagram (both crop to a circle)
+- `*-facebook-cover-3280x1248.png` (sharp, 2x) and `-1640x624.png`: Facebook cover
+- `*-reel-title-sample-2160x3840.png`: how a reel title screen looks
+- `*-emblem-transparent-2048.png`: the emblem alone, for overlays and covers
+
+All branding must be super high resolution, crisp and clear. Render at 2x to 3x and scale down. Never upscale a small file.
+
+## Colors
+| Use | Hex |
+|---|---|
+| Red clay (background) | `#7A2E1E` |
+| Deep clay (background bottom) | `#5A1F14` |
+| Cream (name) | `#FBEFE2` |
+| Peach pink ("Love") | `#F6B38E` |
+| Gold (tagline, highlight word) | `#F2C14E` |
+| Clay orange (kicker chip) | `#E5714A` |
+| Pine (hill trees) | `#3E140C` |
+
+## Type
+- "Love": Lora Italic, weight 600
+- Name and reel headlines: Anton
+- Tagline, labels, kicker chip: Montserrat, weight 800, wide letter spacing
+- On-screen captions: Anton, white with a thin black outline, one highlight word in the brand gold/orange
+
+## Words
+- Tagline: STORIES FROM ACROSS THE PEACH STATE
+- Reel kicker chip: GEORGIA HISTORY
+- Bio (Instagram and Facebook): Stories from across the Peach State 🍑 History, hidden gems and the places that make Georgia home. New reels every day.
+- Hashtags: #GeorgiaHistory #LoveGeorgia plus up to 3 topical tags. Never more than 5 in total.
