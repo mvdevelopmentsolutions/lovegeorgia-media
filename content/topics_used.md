@@ -8,3 +8,4 @@ Cross-account rule: Love Augusta, Love Georgia and Love Southeast must never run
 Georgia statewide: towns, landmarks, history, food, nature, people-free place stories. Skip Augusta and the CSRA topics that Love Augusta already covered (see the cross-account rule).
 
 ## Used
+- 2026-12-16 | Georgia's 1829 gold rush near Dahlonega | started before California's (example, not posted)
