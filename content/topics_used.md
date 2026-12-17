@@ -15,3 +15,10 @@ Georgia statewide: towns, landmarks, history, food, nature, people-free place st
 - 2026-12-21 | ocmulgee great temple mound | Who built these hills? Not nature
 - 2026-12-22 | jekyll island club 1886 | A club bought this island in 1886
 - 2026-12-23 | vidalia sweet onion sulfur | Why is this onion so sweet?
+- 2026-12-24 | tybee island lighthouse | Still shining since 1867?
+- 2026-12-25 | great locomotive chase 1862 | A stolen train in 1862?
+- 2026-12-26 | cumberland island wild horses | Wild horses on a beach?
+- 2026-12-27 | stone mountain granite dome | Older than you think?
+- 2026-12-28 | amicalola falls tumbling waters | Georgia's tallest waterfall?
+- 2026-12-29 | juliette whistle stop cafe | Seen this cafe before?
+- 2026-12-30 | chief vann house | A brick house from 1804?

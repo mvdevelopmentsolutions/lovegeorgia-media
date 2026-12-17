@@ -16,3 +16,10 @@ Account: @lovegeorgiausa on Facebook and Instagram.
 | Mon Dec 21 | [Who built these hills? Not nature](2026-12-21/1-ocmulgee-great-temple-mound.mp4) |
 | Tue Dec 22 | [A club bought this island in 1886](2026-12-22/1-jekyll-island-club-1886.mp4) |
 | Wed Dec 23 | [Why is this onion so sweet?](2026-12-23/1-vidalia-sweet-onion-sulfur.mp4) |
+| Thu Dec 24 | [Still shining since 1867?](2026-12-24/1-tybee-island-lighthouse.mp4) |
+| Fri Dec 25 | [A stolen train in 1862?](2026-12-25/1-great-locomotive-chase-1862.mp4) |
+| Sat Dec 26 | [Wild horses on a beach?](2026-12-26/1-cumberland-island-wild-horses.mp4) |
+| Sun Dec 27 | [Older than you think?](2026-12-27/1-stone-mountain-granite-dome.mp4) |
+| Mon Dec 28 | [Georgia's tallest waterfall?](2026-12-28/1-amicalola-falls-tumbling-waters.mp4) |
+| Tue Dec 29 | [Seen this cafe before?](2026-12-29/1-juliette-whistle-stop-cafe.mp4) |
+| Wed Dec 30 | [A brick house from 1804?](2026-12-30/1-chief-vann-house.mp4) |
