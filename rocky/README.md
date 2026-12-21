@@ -23,3 +23,10 @@ Account: @lovegeorgiausa on Facebook and Instagram.
 | Mon Dec 28 | [Georgia's tallest waterfall?](2026-12-28/1-amicalola-falls-tumbling-waters.mp4) |
 | Tue Dec 29 | [Seen this cafe before?](2026-12-29/1-juliette-whistle-stop-cafe.mp4) |
 | Wed Dec 30 | [A brick house from 1804?](2026-12-30/1-chief-vann-house.mp4) |
+| Thu Dec 31 | [A president's cottage in Georgia?](2026-12-31/1-little-white-house-warm-springs.mp4) |
+| Fri Jan 1 | [Opened on Christmas Day?](2027-01-01/1-fox-theatre-atlanta-1929.mp4) |
+| Sat Jan 2 | [A prison camp in Georgia?](2027-01-02/1-andersonville-camp-sumter.mp4) |
+| Sun Jan 3 | [A palace in Macon, Georgia?](2027-01-03/1-johnston-felton-hay-house-macon.mp4) |
+| Mon Jan 4 | [Where is the highest point?](2027-01-04/1-brasstown-bald.mp4) |
+| Tue Jan 5 | [How deep is this gorge?](2027-01-05/1-tallulah-gorge.mp4) |
+| Wed Jan 6 | [A Civil War battle on a mountain?](2027-01-06/1-kennesaw-mountain-1864.mp4) |

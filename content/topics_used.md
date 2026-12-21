@@ -22,3 +22,10 @@ Georgia statewide: towns, landmarks, history, food, nature, people-free place st
 - 2026-12-28 | amicalola falls tumbling waters | Georgia's tallest waterfall?
 - 2026-12-29 | juliette whistle stop cafe | Seen this cafe before?
 - 2026-12-30 | chief vann house | A brick house from 1804?
+- 2026-12-31 | little white house warm springs | A president's cottage in Georgia?
+- 2027-01-01 | fox theatre atlanta 1929 | Opened on Christmas Day?
+- 2027-01-02 | andersonville camp sumter | A prison camp in Georgia?
+- 2027-01-03 | johnston felton hay house macon | A palace in Macon, Georgia?
+- 2027-01-04 | brasstown bald | Where is the highest point?
+- 2027-01-05 | tallulah gorge | How deep is this gorge?
+- 2027-01-06 | kennesaw mountain 1864 | A Civil War battle on a mountain?
