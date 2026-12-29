@@ -30,3 +30,10 @@ Account: @lovegeorgiausa on Facebook and Instagram.
 | Mon Jan 4 | [Where is the highest point?](2027-01-04/1-brasstown-bald.mp4) |
 | Tue Jan 5 | [How deep is this gorge?](2027-01-05/1-tallulah-gorge.mp4) |
 | Wed Jan 6 | [A Civil War battle on a mountain?](2027-01-06/1-kennesaw-mountain-1864.mp4) |
+| Thu Jan 7 | [A city built around squares?](2027-01-07/1-savannah-squares-oglethorpe-plan.mp4) |
+| Fri Jan 8 | [America's first battlefield park?](2027-01-08/1-chickamauga-first-military-park.mp4) |
+| Sat Jan 9 | [A tunnel of oak trees?](2027-01-09/1-wormsloe-oak-avenue.mp4) |
+| Sun Jan 10 | [A giant bird made of rock?](2027-01-10/1-rock-eagle-effigy-mound.mp4) |
+| Mon Jan 11 | [Where Georgia stopped Spain?](2027-01-11/1-fort-frederica-bloody-marsh.mp4) |
+| Tue Jan 12 | [Is this dome really gold?](2027-01-12/1-georgia-capitol-gold-dome.mp4) |
+| Wed Jan 13 | [Ruins in the woods near Atlanta?](2027-01-13/1-sweetwater-creek-new-manchester-mill.mp4) |

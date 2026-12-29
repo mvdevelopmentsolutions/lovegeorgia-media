@@ -29,3 +29,10 @@ Georgia statewide: towns, landmarks, history, food, nature, people-free place st
 - 2027-01-04 | brasstown bald | Where is the highest point?
 - 2027-01-05 | tallulah gorge | How deep is this gorge?
 - 2027-01-06 | kennesaw mountain 1864 | A Civil War battle on a mountain?
+- 2027-01-07 | savannah squares oglethorpe plan | A city built around squares?
+- 2027-01-08 | chickamauga first military park | America's first battlefield park?
+- 2027-01-09 | wormsloe oak avenue | A tunnel of oak trees?
+- 2027-01-10 | rock eagle effigy mound | A giant bird made of rock?
+- 2027-01-11 | fort frederica bloody marsh | Where Georgia stopped Spain?
+- 2027-01-12 | georgia capitol gold dome | Is this dome really gold?
+- 2027-01-13 | sweetwater creek new manchester mill | Ruins in the woods near Atlanta?
